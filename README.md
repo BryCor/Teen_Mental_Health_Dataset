@@ -1,4 +1,5 @@
 # Teen_Mental_Health_Dataset
+Analyzing how social media affects stress, anxiety, and sleep
 
 ## About Dataset 
 Dataset Overview
